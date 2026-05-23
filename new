@@ -1,0 +1,404 @@
+export default function ReviveMacLandingPage() {
+  return (
+    <div className="min-h-screen bg-[#F5F5F7] text-[#111111] font-sans">
+      {/* NAVBAR */}
+      <header className="sticky top-0 z-50 backdrop-blur-xl bg-white/70 border-b border-[#E5E5EA]">
+        <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+          <div className="flex items-center gap-3">
+            <div className="w-8 h-8 rounded-xl bg-[#007AFF] flex items-center justify-center text-white font-bold">
+              
+            </div>
+            <span className="font-semibold text-lg">revivemac.de</span>
+          </div>
+
+          <nav className="hidden md:flex items-center gap-8 text-sm font-medium text-[#6E6E73]">
+            <a href="#services" className="hover:text-black transition">Services</a>
+            <a href="#booking" className="hover:text-black transition">Ablauf</a>
+            <a href="#about" className="hover:text-black transition">Über uns</a>
+            <a href="#shop" className="hover:text-black transition">Shop</a>
+          </nav>
+
+          <button className="bg-[#007AFF] hover:bg-blue-600 transition text-white px-5 py-3 rounded-2xl font-semibold shadow-lg shadow-blue-500/20">
+            Termin buchen
+          </button>
+        </div>
+      </header>
+
+      {/* HERO */}
+      <section className="max-w-7xl mx-auto px-6 py-16 lg:py-24 grid lg:grid-cols-2 gap-16 items-center">
+        <div>
+          <div className="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full border border-[#E5E5EA] mb-8 text-sm font-medium text-[#6E6E73] shadow-sm">
+            <span className="w-2 h-2 rounded-full bg-[#34C759]"></span>
+            Heute Termine verfügbar
+          </div>
+
+          <h1 className="text-5xl lg:text-7xl font-black leading-[0.95] tracking-tight mb-8">
+            Dein Mac verdient ein zweites Leben.
+          </h1>
+
+          <p className="text-xl text-[#6E6E73] leading-relaxed max-w-xl mb-10">
+            Premium Apple Reparaturen für iPhone, MacBook und iPad. Schnell online buchen oder direkt vorbeikommen.
+          </p>
+
+          <div className="flex flex-col sm:flex-row gap-4 mb-12">
+            <button className="bg-[#007AFF] hover:bg-blue-600 transition text-white px-8 py-5 rounded-2xl font-semibold text-lg shadow-2xl shadow-blue-500/25">
+              Online Reparatur buchen
+            </button>
+
+            <button className="bg-white border border-[#E5E5EA] hover:border-[#007AFF] transition px-8 py-5 rounded-2xl font-semibold text-lg">
+              Reparatur finden
+            </button>
+          </div>
+
+          <div className="grid grid-cols-3 gap-6 max-w-lg">
+            <div>
+              <div className="text-3xl font-black">4500+</div>
+              <div className="text-sm text-[#6E6E73] mt-1">Geräte repariert</div>
+            </div>
+            <div>
+              <div className="text-3xl font-black">24h</div>
+              <div className="text-sm text-[#6E6E73] mt-1">Durchschnitt</div>
+            </div>
+            <div>
+              <div className="text-3xl font-black">98%</div>
+              <div className="text-sm text-[#6E6E73] mt-1">Positive Reviews</div>
+            </div>
+          </div>
+        </div>
+
+        {/* HERO VISUAL */}
+        <div className="relative">
+          <div className="absolute inset-0 bg-[#007AFF]/10 blur-3xl rounded-full"></div>
+
+          <div className="relative bg-white rounded-[40px] overflow-hidden border border-[#E5E5EA] shadow-2xl">
+            <img
+              src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1600&auto=format&fit=crop"
+              alt="Apple Repair"
+              className="w-full h-[620px] object-cover"
+            />
+
+            <div className="absolute top-6 left-6 right-6 bg-white/80 backdrop-blur-xl rounded-3xl p-4 border border-white/50 shadow-lg flex items-center justify-between">
+              <div>
+                <div className="text-sm text-[#6E6E73]">Aktuell repariert</div>
+                <div className="font-semibold">MacBook Pro M2</div>
+              </div>
+
+              <div className="bg-[#34C759]/10 text-[#34C759] px-4 py-2 rounded-full text-sm font-semibold">
+                45 min verbleibend
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* QUICK REPAIR FINDER */}
+      <section id="services" className="max-w-7xl mx-auto px-6 py-20">
+        <div className="text-center mb-16">
+          <h2 className="text-4xl lg:text-6xl font-black tracking-tight mb-6">
+            Was möchtest du reparieren?
+          </h2>
+          <p className="text-[#6E6E73] text-xl max-w-2xl mx-auto">
+            Wähle dein Gerät und buche deinen Reparaturtermin in weniger als 2 Minuten.
+          </p>
+        </div>
+
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          {[
+            {
+              name: 'iPhone',
+              image: '📱',
+              desc: 'Display, Akku, Kamera'
+            },
+            {
+              name: 'MacBook',
+              image: '💻',
+              desc: 'SSD, Mainboard, Display'
+            },
+            {
+              name: 'iPad',
+              image: '📲',
+              desc: 'Touchscreen, Akku'
+            },
+            {
+              name: 'Apple Watch',
+              image: '⌚',
+              desc: 'Display & Wasserschäden'
+            }
+          ].map((item) => (
+            <div
+              key={item.name}
+              className="group bg-white border border-[#E5E5EA] rounded-[32px] p-10 hover:-translate-y-2 transition-all duration-300 hover:shadow-2xl hover:shadow-black/5 cursor-pointer"
+            >
+              <div className="w-24 h-24 rounded-[28px] bg-[#F5F5F7] flex items-center justify-center text-5xl mb-8 group-hover:bg-[#007AFF]/10 transition">
+                {item.image}
+              </div>
+
+              <h3 className="text-2xl font-bold mb-3">{item.name}</h3>
+
+              <p className="text-[#6E6E73] leading-relaxed mb-8">
+                {item.desc}
+              </p>
+
+              <button className="w-full bg-[#F5F5F7] group-hover:bg-[#007AFF] group-hover:text-white transition rounded-2xl py-4 font-semibold">
+                Reparatur auswählen
+              </button>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* BOOKING FLOW */}
+      <section id="booking" className="py-24 bg-[#1C1C1E] text-white overflow-hidden">
+        <div className="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-20 items-center">
+          <div>
+            <div className="inline-flex items-center gap-2 bg-white/10 border border-white/10 px-4 py-2 rounded-full text-sm mb-8">
+              <span className="w-2 h-2 rounded-full bg-[#34C759]"></span>
+              Smart Booking System
+            </div>
+
+            <h2 className="text-5xl lg:text-6xl font-black leading-tight mb-8">
+              Online buchen wie bei Apple.
+            </h2>
+
+            <p className="text-white/70 text-xl leading-relaxed mb-12 max-w-xl">
+              Transparent, schnell und komplett digital. Wähle dein Gerät, Problem und deinen Termin.
+            </p>
+
+            <div className="space-y-6">
+              {[
+                'Gerät auswählen',
+                'Problem definieren',
+                'Termin buchen',
+                'Status live verfolgen'
+              ].map((step, index) => (
+                <div key={step} className="flex items-center gap-5">
+                  <div className="w-12 h-12 rounded-2xl bg-[#007AFF] flex items-center justify-center font-bold text-lg">
+                    {index + 1}
+                  </div>
+                  <div className="text-xl font-medium">{step}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="bg-white text-black rounded-[40px] p-8 shadow-2xl">
+            <div className="flex items-center justify-between mb-10">
+              <div>
+                <div className="text-sm text-[#6E6E73]">Online Reparatur</div>
+                <div className="text-2xl font-bold">Termin buchen</div>
+              </div>
+
+              <div className="bg-[#34C759]/10 text-[#34C759] px-4 py-2 rounded-full text-sm font-semibold">
+                Heute verfügbar
+              </div>
+            </div>
+
+            <div className="space-y-6">
+              <div>
+                <label className="text-sm font-medium text-[#6E6E73] block mb-3">
+                  Gerät
+                </label>
+                <div className="bg-[#F5F5F7] rounded-2xl p-5 border border-[#E5E5EA] font-medium">
+                  iPhone 14 Pro
+                </div>
+              </div>
+
+              <div>
+                <label className="text-sm font-medium text-[#6E6E73] block mb-3">
+                  Problem
+                </label>
+                <div className="bg-[#F5F5F7] rounded-2xl p-5 border border-[#E5E5EA] font-medium">
+                  Display Austausch
+                </div>
+              </div>
+
+              <div>
+                <label className="text-sm font-medium text-[#6E6E73] block mb-4">
+                  Verfügbare Zeiten
+                </label>
+
+                <div className="grid grid-cols-3 gap-3">
+                  {['10:00', '11:20', '12:30', '14:00', '15:20', '16:10'].map((time, index) => (
+                    <button
+                      key={time}
+                      className={`rounded-2xl py-4 font-semibold transition ${
+                        index === 1
+                          ? 'bg-[#007AFF] text-white'
+                          : 'bg-[#F5F5F7] hover:bg-[#007AFF]/10'
+                      }`}
+                    >
+                      {time}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              <button className="w-full bg-[#007AFF] hover:bg-blue-600 transition text-white py-5 rounded-2xl font-bold text-lg shadow-xl shadow-blue-500/20 mt-6">
+                Termin bestätigen
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* SERVICES */}
+      <section className="max-w-7xl mx-auto px-6 py-24">
+        <div className="flex items-end justify-between mb-16">
+          <div>
+            <h2 className="text-4xl lg:text-6xl font-black tracking-tight mb-6">
+              Beliebte Reparaturen
+            </h2>
+            <p className="text-[#6E6E73] text-xl">
+              Transparente Preise und schnelle Reparaturen.
+            </p>
+          </div>
+
+          <button className="hidden lg:block bg-white border border-[#E5E5EA] px-6 py-4 rounded-2xl font-semibold hover:border-[#007AFF] transition">
+            Alle anzeigen
+          </button>
+        </div>
+
+        <div className="grid lg:grid-cols-3 gap-8">
+          {[
+            {
+              title: 'Display Austausch',
+              price: 'ab 79€',
+              time: '45 min'
+            },
+            {
+              title: 'Akku Austausch',
+              price: 'ab 69€',
+              time: 'Same Day'
+            },
+            {
+              title: 'Wasserschaden',
+              price: 'Analyse kostenlos',
+              time: '24h Diagnose'
+            }
+          ].map((item) => (
+            <div
+              key={item.title}
+              className="bg-white rounded-[32px] p-10 border border-[#E5E5EA] hover:shadow-2xl hover:shadow-black/5 transition"
+            >
+              <div className="w-16 h-16 rounded-2xl bg-[#007AFF]/10 flex items-center justify-center text-[#007AFF] text-2xl mb-8">
+                ⚡
+              </div>
+
+              <h3 className="text-3xl font-bold mb-6">{item.title}</h3>
+
+              <div className="flex items-center justify-between mb-10">
+                <div>
+                  <div className="text-sm text-[#6E6E73]">Preis</div>
+                  <div className="text-2xl font-black">{item.price}</div>
+                </div>
+
+                <div className="bg-[#34C759]/10 text-[#34C759] px-4 py-2 rounded-full text-sm font-semibold">
+                  {item.time}
+                </div>
+              </div>
+
+              <button className="w-full bg-[#F5F5F7] hover:bg-[#007AFF] hover:text-white transition py-4 rounded-2xl font-semibold">
+                Jetzt buchen
+              </button>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* TRUST SECTION */}
+      <section className="bg-white border-t border-[#E5E5EA] py-24">
+        <div className="max-w-7xl mx-auto px-6 text-center">
+          <h2 className="text-4xl lg:text-6xl font-black tracking-tight mb-16">
+            Warum ReviveMac?
+          </h2>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            {[
+              {
+                title: 'Zertifizierte Techniker',
+                desc: 'Professionelle Reparaturen mit hochwertigen Ersatzteilen.'
+              },
+              {
+                title: 'Schnelle Reparatur',
+                desc: 'Viele Reparaturen werden noch am selben Tag erledigt.'
+              },
+              {
+                title: 'Volle Transparenz',
+                desc: 'Klare Preise ohne versteckte Kosten oder Überraschungen.'
+              }
+            ].map((item) => (
+              <div
+                key={item.title}
+                className="bg-[#F5F5F7] rounded-[32px] p-10"
+              >
+                <div className="w-16 h-16 rounded-2xl bg-[#007AFF] text-white flex items-center justify-center text-2xl mx-auto mb-8">
+                  ✓
+                </div>
+
+                <h3 className="text-2xl font-bold mb-4">{item.title}</h3>
+
+                <p className="text-[#6E6E73] leading-relaxed text-lg">
+                  {item.desc}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* FOOTER */}
+      <footer className="bg-[#1C1C1E] text-white py-16">
+        <div className="max-w-7xl mx-auto px-6 flex flex-col lg:flex-row justify-between gap-12">
+          <div>
+            <div className="flex items-center gap-3 mb-6">
+              <div className="w-10 h-10 rounded-xl bg-[#007AFF] flex items-center justify-center text-white font-bold">
+                
+              </div>
+              <span className="font-semibold text-xl">revivemac.de</span>
+            </div>
+
+            <p className="text-white/70 max-w-md leading-relaxed">
+              Premium Apple Reparatur Service für Augsburg und ganz Deutschland.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-10 text-sm">
+            <div>
+              <div className="font-semibold mb-4">Services</div>
+              <div className="space-y-3 text-white/70">
+                <div>iPhone</div>
+                <div>MacBook</div>
+                <div>iPad</div>
+              </div>
+            </div>
+
+            <div>
+              <div className="font-semibold mb-4">Unternehmen</div>
+              <div className="space-y-3 text-white/70">
+                <div>Über uns</div>
+                <div>Kontakt</div>
+                <div>FAQ</div>
+              </div>
+            </div>
+
+            <div>
+              <div className="font-semibold mb-4">Support</div>
+              <div className="space-y-3 text-white/70">
+                <div>Live Chat</div>
+                <div>Termin buchen</div>
+                <div>Reparaturstatus</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
+
+      {/* MOBILE STICKY CTA */}
+      <div className="fixed bottom-5 left-5 right-5 md:hidden z-50">
+        <button className="w-full bg-[#007AFF] text-white py-5 rounded-2xl font-bold shadow-2xl shadow-blue-500/30">
+          Termin buchen
+        </button>
+      </div>
+    </div>
+  )
+}
